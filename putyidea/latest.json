@@ -1,0 +1,11 @@
+{
+  "version": "0.1.61",
+  "notes": "PutyIDEA 0.1.61",
+  "pub_date": "2026-12-10T01:30:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "",
+      "url": "https://github.com/Layne2016/puty-dist/releases/download/putyidea-v0.1.61/PutyIDEA_0.1.61_x64-setup.nsis.zip"
+    }
+  }
+}
