@@ -1,11 +1,11 @@
 {
-  "version": "0.1.61",
-  "notes": "PutyIDEA 0.1.61",
-  "pub_date": "2026-12-10T04:39:11Z",
+  "version": "0.1.62",
+  "notes": "PutyIDEA 0.1.62",
+  "pub_date": "2026-12-10T10:41:02Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUFk4dUxJZFNWcVAwSGprZERxUkVSdEtCMGwxeVdaNVlnd042MXlhWUMxMzZLOTgyWFZkU2Z1UDFIQXlocTZ5RE9KTkpHNXA0ZTNaSUxhME5wZUsydkR4djNiNnJzMHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc3NTI5CWZpbGU6UHV0eUlERUFfMC4xLjYxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNjEKbFdUa1drZXFPQ0FpVmFyOG4xRU9qNkE2aDJaa2FLSzhEbnR0MWRzMkpDM2s2cEFkbmJEYTlVamlHZ3czbER2VlAvM0RVUnpleC84UlF0K2hpRXF6RHc9PQo=",
-      "url": "https://github.com/Layne2016/puty-dist/releases/download/putyidea-v0.1.61/PutyIDEA_0.1.61_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUFk4dUxJZFNWcU9QaFJrd0ZVMWg0Y1NZQXNlTXVKNVR2azhaTHE3ZkxJYzZXNVd1emFJZTVTc09JVVYya2NGL1YxRTZlT2RIZ0w4ZXpxN3lRVjNYanNwMlgrcXR0YVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk5MjQ0CWZpbGU6UHV0eUlERUFfMC4xLjYyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNjIKakY0YW1HWjdaK1FvTkE2T1NFMDY5YVZWamlOZHpndlBXVFRDb1JOUGFkT0cwM0l2SUxhQVc2TXJOeTZic211VStHWjA3NXNmMzgySk1IM0E0TzlOQWc9PQo=",
+      "url": "https://github.com/Layne2016/puty-dist/releases/download/putyidea-v0.1.62/PutyIDEA_0.1.62_x64-setup.exe"
     }
   }
 }
